@@ -1,91 +1,83 @@
 <div align="center">
 
 # André Gomes Martins
-### Web Designer & Front-End Developer
+**Web Designer & Front-End Developer** · UI/UX, Landing Pages & Experiências Interativas
 
-Interfaces modernas, identidade visual marcante e experiências interativas focadas em conversão.  
-Aqui estão alguns dos projetos publicados — **clique em qualquer projeto para navegar ao vivo**.
-
-[![Netlify](https://img.shields.io/badge/Deploy-Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)](https://app.netlify.com/)
-[![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)](https://tailwindcss.com/)
+[![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8)](https://tailwindcss.com/)
+[![Netlify](https://img.shields.io/badge/Deploy-Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)](https://app.netlify.com/)
 
 </div>
 
 ---
 
-## Projetos em Destaque
+### Projetos Publicados *(clique para navegar ao vivo)*
 
-### 1. Rohilla Supermercado — Frescor e Economia Todos os Dias
-> **Categoria:** Supermercado / E-commerce · **2026**  
-> E-commerce completo com encarte semanal, departamentos e ofertas em destaque.  
-> **[Acessar site ao vivo ↗](https://rohillasupermercado.netlify.app/)**
-
-| Capa do Projeto | Prévia em Vídeo |
-| :---: | :---: |
-| <a href="https://rohillasupermercado.netlify.app/"><img src="./assets/covers/rohilla-supermercado.jpg" alt="Capa Rohilla Supermercado" width="380" /></a> | <a href="https://rohillasupermercado.netlify.app/"><img src="./assets/previews/rohilla-supermercado.gif" alt="Preview em vídeo Rohilla Supermercado" width="380" /></a> |
-
----
-
-### 2. VELLOR DETAIL — Estética Automotiva de Alto Padrão
-> **Categoria:** Estética Automotiva · **2026**  
-> Experiência 3D interativa, agendamento direto no WhatsApp e visual dark-luxury.  
-> **[Acessar site ao vivo ↗](https://vellor-detail.netlify.app/)**
-
-| Capa do Projeto | Prévia em Vídeo |
-| :---: | :---: |
-| <a href="https://vellor-detail.netlify.app/"><img src="./assets/covers/vellor-detail.jpg" alt="Capa VELLOR DETAIL" width="380" /></a> | <a href="https://vellor-detail.netlify.app/"><img src="./assets/previews/vellor-detail.gif" alt="Preview em vídeo VELLOR DETAIL" width="380" /></a> |
-
----
-
-### 3. Don Matteo Pizzaria — Pizza Artesanal e Delivery
-> **Categoria:** Pizzaria / Gastronomia · **2026**  
-> Cardápio interativo, visual apetitoso e pedido direto no WhatsApp.  
-> **[Acessar site ao vivo ↗](https://donmatteo.netlify.app/)**
-
-| Capa do Projeto | Prévia em Vídeo |
-| :---: | :---: |
-| <a href="https://donmatteo.netlify.app/"><img src="./assets/covers/don-matteo.jpg" alt="Capa Don Matteo Pizzaria" width="380" /></a> | <a href="https://donmatteo.netlify.app/"><img src="./assets/previews/don-matteo.gif" alt="Preview em vídeo Don Matteo Pizzaria" width="380" /></a> |
-
----
-
-### 4. Áurea Odonto — Site Institucional para Clínica Odontológica
-> **Categoria:** Odontologia / Saúde · **2026**  
-> Design focado em autoridade, agendamento rápido e estética limpa.  
-> **[Acessar site ao vivo ↗](https://aurea-odonto.netlify.app/)**
-
-| Capa do Projeto | Prévia em Vídeo |
-| :---: | :---: |
-| <a href="https://aurea-odonto.netlify.app/"><img src="./assets/covers/aurea-odonto.jpg" alt="Capa Áurea Odonto" width="380" /></a> | <a href="https://aurea-odonto.netlify.app/"><img src="./assets/previews/aurea-odonto.gif" alt="Preview em vídeo Áurea Odonto" width="380" /></a> |
-
----
-
-### 5. Baron Barbearia — Identidade Visual e Landing Page
-> **Categoria:** Barbearia / Lifestyle · **2026**  
-> Estética urbana marcante com foco em agendamentos e serviços premium.  
-> **[Acessar site ao vivo ↗](https://baronbarbearia.netlify.app/)**
-
-| Capa do Projeto | Prévia em Vídeo |
-| :---: | :---: |
-| <a href="https://baronbarbearia.netlify.app/"><img src="./assets/covers/baron-barbearia.jpg" alt="Capa Baron Barbearia" width="380" /></a> | <a href="https://baronbarbearia.netlify.app/"><img src="./assets/previews/baron-barbearia.gif" alt="Preview em vídeo Baron Barbearia" width="380" /></a> |
-
----
-
-### 6. GTA VI Concept — Portfólio Conceitual
-> **Categoria:** Conceito Interativo · **2026**  
-> Direção de arte vibrante, tipografia de impacto e interações fluidas.  
-> **[Acessar site ao vivo ↗](https://gtavbr.netlify.app/)**
-
-| Capa do Projeto | Prévia em Vídeo |
-| :---: | :---: |
-| <a href="https://gtavbr.netlify.app/"><img src="./assets/covers/gta-vi.jpg" alt="Capa GTA VI Concept" width="380" /></a> | <a href="https://gtavbr.netlify.app/"><img src="./assets/previews/gta-vi.gif" alt="Preview em vídeo GTA VI Concept" width="380" /></a> |
-
----
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://rohillasupermercado.netlify.app/">
+        <img src="./assets/previews/rohilla-supermercado.gif" alt="Rohilla Supermercado" width="100%" />
+      </a>
+      <br /><br />
+      <strong><a href="https://rohillasupermercado.netlify.app/">Rohilla Supermercado ↗</a></strong> · <sub>E-commerce</sub><br />
+      <sub>E-commerce completo com encarte semanal, departamentos e ofertas.</sub><br />
+      <sub><a href="./assets/covers/rohilla-supermercado.jpg">Ver capa</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://vellor-detail.netlify.app/">
+        <img src="./assets/previews/vellor-detail.gif" alt="VELLOR DETAIL" width="100%" />
+      </a>
+      <br /><br />
+      <strong><a href="https://vellor-detail.netlify.app/">VELLOR DETAIL ↗</a></strong> · <sub>Estética Automotiva</sub><br />
+      <sub>Experiência 3D interativa, visual dark-luxury e agendamento via WhatsApp.</sub><br />
+      <sub><a href="./assets/covers/vellor-detail.jpg">Ver capa</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://donmatteo.netlify.app/">
+        <img src="./assets/previews/don-matteo.gif" alt="Don Matteo Pizzaria" width="100%" />
+      </a>
+      <br /><br />
+      <strong><a href="https://donmatteo.netlify.app/">Don Matteo Pizzaria ↗</a></strong> · <sub>Gastronomia</sub><br />
+      <sub>Cardápio interativo de pizza artesanal com pedido direto no WhatsApp.</sub><br />
+      <sub><a href="./assets/covers/don-matteo.jpg">Ver capa</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://aurea-odonto.netlify.app/">
+        <img src="./assets/previews/aurea-odonto.gif" alt="Áurea Odonto" width="100%" />
+      </a>
+      <br /><br />
+      <strong><a href="https://aurea-odonto.netlify.app/">Áurea Odonto ↗</a></strong> · <sub>Odontologia</sub><br />
+      <sub>Site institucional focado em autoridade, agendamento rápido e estética limpa.</sub><br />
+      <sub><a href="./assets/covers/aurea-odonto.jpg">Ver capa</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://baronbarbearia.netlify.app/">
+        <img src="./assets/previews/baron-barbearia.gif" alt="Baron Barbearia" width="100%" />
+      </a>
+      <br /><br />
+      <strong><a href="https://baronbarbearia.netlify.app/">Baron Barbearia ↗</a></strong> · <sub>Barbearia</sub><br />
+      <sub>Identidade visual urbana com foco em agendamentos e serviços premium.</sub><br />
+      <sub><a href="./assets/covers/baron-barbearia.jpg">Ver capa</a></sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://gtavbr.netlify.app/">
+        <img src="./assets/previews/gta-vi.gif" alt="GTA VI Concept" width="100%" />
+      </a>
+      <br /><br />
+      <strong><a href="https://gtavbr.netlify.app/">GTA VI Concept ↗</a></strong> · <sub>Conceito Interativo</sub><br />
+      <sub>Direção de arte vibrante, tipografia de impacto e interações fluidas.</sub><br />
+      <sub><a href="./assets/covers/gta-vi.jpg">Ver capa</a></sub>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
-
-*Os códigos-fonte dos projetos comerciais permanecem privados; os links acima levam diretamente às versões publicadas para visualização.*
-
+  <sub>Códigos-fonte privados · Vitrine apenas para visualização ao vivo</sub>
 </div>
