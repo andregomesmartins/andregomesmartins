@@ -1,16 +1,7 @@
-<div align="center">
-  <img src="./assets/banner.svg" alt="André Gomes Martins — Web Designer & Front-End Developer" width="100%" />
-</div>
+### André Gomes Martins · Web Designer & Front-End Developer
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Next.js-0F172A?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/React-0F172A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/TypeScript-0F172A?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-0F172A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Netlify-0F172A?style=for-the-badge&logo=netlify&logoColor=00C7B7" alt="Netlify" />
-</p>
-
-### Projetos Publicados *(clique para abrir ao vivo)*
+Interfaces modernas, identidade visual marcante e experiências interativas focadas em conversão.  
+**Projetos publicados** *(clique para navegar ao vivo — códigos-fonte privados)*:
 
 <table>
   <tr>
@@ -74,5 +65,5 @@
 </table>
 
 <p align="center">
-  <sub>Códigos-fonte privados · Vitrine para visualização ao vivo</sub>
+  <sub>Next.js · React · TypeScript · Tailwind CSS · Netlify</sub>
 </p>
